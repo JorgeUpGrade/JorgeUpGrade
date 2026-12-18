@@ -14,3 +14,5 @@ Product lead who builds. At [Contentoo](https://contentoo.com) I ship AI agents,
 **Outside work:** [Asombro](https://asombrovivo.com), my video podcast, and its site.
 
 **Stack I use daily:** TypeScript · Python · PostgreSQL · Claude / MCP · Metabase · Linear
+
+📫 [LinkedIn](https://www.linkedin.com/in/jorge-vazquez-moreno/)
